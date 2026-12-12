@@ -1,5 +1,7 @@
 # Kate Whitefoot — vehicle availability and electric-vehicle choice
 
+This file preserves the pre-execution intake snapshot from commit `165b382`. The study is now complete: see [FINDINGS.md](FINDINGS.md) for actual results and [README.md](README.md) for the implemented planner and reproduction checks. Statements below about work not yet run describe that earlier snapshot.
+
 ## Source
 
 Forsythe, Gillingham, Michalek and Whitefoot, “Technology advancement is driving electric vehicle adoption,” PNAS120(23),e2219396120 (2023). DOI10.1073/pnas.2219396120. [Open article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10265978/). This is a methodological starting point, not a claim to cover her latest work. Article and supplement CC BY-NC-ND4.0; retained privately and linked, not relicensed as our code.
