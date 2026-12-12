@@ -1,0 +1,13 @@
+{
+  "PROTOCOL.md": "d3be4d491b57390a718185756d65f62d46ef858440a6637bcdacd841ecbe1af9",
+  "study/inspect_saved_input.py": "5e3638df1d7ddd167a1cb433988b6ade6dcb74c8f3cc753765c71c38e08b17ac",
+  "study/prepare.py": "614d9514adc494880bac029190b8eecf4db797c2e4c6f6df7de1f209594549c5",
+  "study/run.py": "cedef809b26cbaf4fec8521be5649e838d03d286e928123883314c436d58ff08",
+  "study/validate.py": "a75c93fd107235aa784fc63e8ecff885cdb472f0c065597e3e53c6ebbf7890cb",
+  "study/source_functions.py": "473913c6241b9ceb69e2d2640f0be5c17c63934e9ebb661b30e2fed50c90ad40",
+  "inputs/manifest.json": "7c20d674ccf5ac56e73399f8d5d03afbaa5a64aae2317e4b7a3bf953075f8b30",
+  "inputs/suv-simple.npz": "ba0d253a5b2eef37613916108004faf422937d07d2fcaf86ebdf9fd1ac8370a5",
+  "inputs/car-mixed.npz": "c06653c2e9a3e9d37d2477614128ef90125296e97560830bf25d95d5d36734e5",
+  "inputs/car-simple.npz": "c7445e7c77cf906c0160fc976fed9065b8714971797420dd20696e4092674d2f",
+  "inputs/suv-mixed.npz": "60580c22adbc2ae789a6c99f50c1338ea60263b7425c24b2db8aeacbc87fa090"
+}

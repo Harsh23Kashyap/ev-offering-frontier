@@ -1,0 +1,334 @@
+{
+  "source_commit": "72b0e47620eac4ea8ada45c0bfa40cab7232cd45",
+  "source_file_sha256": "0ec0e7f10d10a44313a5068e46edcb6d4ff55523b75f3d527d9d3dfdf4c972b0",
+  "conditions": [
+    {
+      "id": "car-simple",
+      "market": "car",
+      "model": "simple",
+      "features": [
+        "price",
+        "acc",
+        "oc",
+        "hev",
+        "bev",
+        "bevRange",
+        "nobevFC"
+      ],
+      "draws": 1,
+      "original_alternatives": 1207,
+      "eligible_trims": 1133,
+      "groups": [
+        {
+          "name": "Corolla",
+          "sales": 328479.0,
+          "trim_count": 11
+        },
+        {
+          "name": "Civic",
+          "sales": 268966.0,
+          "trim_count": 22
+        },
+        {
+          "name": "Camry",
+          "sales": 251241.0,
+          "trim_count": 23
+        },
+        {
+          "name": "Accord",
+          "sales": 207732.0,
+          "trim_count": 13
+        },
+        {
+          "name": "Altima",
+          "sales": 203112.0,
+          "trim_count": 12
+        },
+        {
+          "name": "Elantra",
+          "sales": 179466.0,
+          "trim_count": 17
+        },
+        {
+          "name": "Fusion",
+          "sales": 141032.0,
+          "trim_count": 7
+        },
+        {
+          "name": "Malibu",
+          "sales": 128032.0,
+          "trim_count": 5
+        },
+        {
+          "name": "Soul",
+          "sales": 114493.0,
+          "trim_count": 8
+        },
+        {
+          "name": "Sentra",
+          "sales": 86772.0,
+          "trim_count": 4
+        },
+        {
+          "name": "Forte",
+          "sales": 82847.0,
+          "trim_count": 20
+        },
+        {
+          "name": "Impreza",
+          "sales": 80088.0,
+          "trim_count": 12
+        }
+      ],
+      "pool_original_sales_fraction": 0.5388136354748662,
+      "path": "inputs/car-simple.npz",
+      "sha256": "c7445e7c77cf906c0160fc976fed9065b8714971797420dd20696e4092674d2f"
+    },
+    {
+      "id": "car-mixed",
+      "market": "car",
+      "model": "mixed",
+      "features": [
+        "price",
+        "acc",
+        "oc",
+        "hev",
+        "bev",
+        "bevRange",
+        "nobevFC"
+      ],
+      "draws": 20000,
+      "original_alternatives": 1207,
+      "eligible_trims": 1133,
+      "groups": [
+        {
+          "name": "Corolla",
+          "sales": 328479.0,
+          "trim_count": 11
+        },
+        {
+          "name": "Civic",
+          "sales": 268966.0,
+          "trim_count": 22
+        },
+        {
+          "name": "Camry",
+          "sales": 251241.0,
+          "trim_count": 23
+        },
+        {
+          "name": "Accord",
+          "sales": 207732.0,
+          "trim_count": 13
+        },
+        {
+          "name": "Altima",
+          "sales": 203112.0,
+          "trim_count": 12
+        },
+        {
+          "name": "Elantra",
+          "sales": 179466.0,
+          "trim_count": 17
+        },
+        {
+          "name": "Fusion",
+          "sales": 141032.0,
+          "trim_count": 7
+        },
+        {
+          "name": "Malibu",
+          "sales": 128032.0,
+          "trim_count": 5
+        },
+        {
+          "name": "Soul",
+          "sales": 114493.0,
+          "trim_count": 8
+        },
+        {
+          "name": "Sentra",
+          "sales": 86772.0,
+          "trim_count": 4
+        },
+        {
+          "name": "Forte",
+          "sales": 82847.0,
+          "trim_count": 20
+        },
+        {
+          "name": "Impreza",
+          "sales": 80088.0,
+          "trim_count": 12
+        }
+      ],
+      "pool_original_sales_fraction": 0.5388136354748662,
+      "path": "inputs/car-mixed.npz",
+      "sha256": "c06653c2e9a3e9d37d2477614128ef90125296e97560830bf25d95d5d36734e5"
+    },
+    {
+      "id": "suv-simple",
+      "market": "suv",
+      "model": "simple",
+      "features": [
+        "price",
+        "acc",
+        "oc",
+        "hev",
+        "bev",
+        "bevRange",
+        "nobevFC"
+      ],
+      "draws": 1,
+      "original_alternatives": 1216,
+      "eligible_trims": 1144,
+      "groups": [
+        {
+          "name": "Equinox",
+          "sales": 356426.0,
+          "trim_count": 77
+        },
+        {
+          "name": "CR-V",
+          "sales": 307476.0,
+          "trim_count": 12
+        },
+        {
+          "name": "RAV4",
+          "sales": 307269.0,
+          "trim_count": 14
+        },
+        {
+          "name": "Explorer",
+          "sales": 245739.0,
+          "trim_count": 9
+        },
+        {
+          "name": "Escape",
+          "sales": 233777.0,
+          "trim_count": 6
+        },
+        {
+          "name": "Grand Cherokee",
+          "sales": 206115.0,
+          "trim_count": 15
+        },
+        {
+          "name": "Rogue",
+          "sales": 200142.0,
+          "trim_count": 6
+        },
+        {
+          "name": "Outback",
+          "sales": 200000.0,
+          "trim_count": 7
+        },
+        {
+          "name": "Forester",
+          "sales": 189898.0,
+          "trim_count": 5
+        },
+        {
+          "name": "Traverse",
+          "sales": 182361.0,
+          "trim_count": 13
+        },
+        {
+          "name": "Wrangler",
+          "sales": 176840.0,
+          "trim_count": 17
+        },
+        {
+          "name": "Santa Fe",
+          "sales": 149894.0,
+          "trim_count": 16
+        }
+      ],
+      "pool_original_sales_fraction": 0.3534572137700639,
+      "path": "inputs/suv-simple.npz",
+      "sha256": "ba0d253a5b2eef37613916108004faf422937d07d2fcaf86ebdf9fd1ac8370a5"
+    },
+    {
+      "id": "suv-mixed",
+      "market": "suv",
+      "model": "mixed",
+      "features": [
+        "price",
+        "acc",
+        "oc",
+        "hev",
+        "bev",
+        "bevRange",
+        "nobevFC"
+      ],
+      "draws": 20000,
+      "original_alternatives": 1216,
+      "eligible_trims": 1144,
+      "groups": [
+        {
+          "name": "Equinox",
+          "sales": 356426.0,
+          "trim_count": 77
+        },
+        {
+          "name": "CR-V",
+          "sales": 307476.0,
+          "trim_count": 12
+        },
+        {
+          "name": "RAV4",
+          "sales": 307269.0,
+          "trim_count": 14
+        },
+        {
+          "name": "Explorer",
+          "sales": 245739.0,
+          "trim_count": 9
+        },
+        {
+          "name": "Escape",
+          "sales": 233777.0,
+          "trim_count": 6
+        },
+        {
+          "name": "Grand Cherokee",
+          "sales": 206115.0,
+          "trim_count": 15
+        },
+        {
+          "name": "Rogue",
+          "sales": 200142.0,
+          "trim_count": 6
+        },
+        {
+          "name": "Outback",
+          "sales": 200000.0,
+          "trim_count": 7
+        },
+        {
+          "name": "Forester",
+          "sales": 189898.0,
+          "trim_count": 5
+        },
+        {
+          "name": "Traverse",
+          "sales": 182361.0,
+          "trim_count": 13
+        },
+        {
+          "name": "Wrangler",
+          "sales": 176840.0,
+          "trim_count": 17
+        },
+        {
+          "name": "Santa Fe",
+          "sales": 149894.0,
+          "trim_count": 16
+        }
+      ],
+      "pool_original_sales_fraction": 0.3534572137700639,
+      "path": "inputs/suv-mixed.npz",
+      "sha256": "60580c22adbc2ae789a6c99f50c1338ea60263b7425c24b2db8aeacbc87fa090"
+    }
+  ]
+}
