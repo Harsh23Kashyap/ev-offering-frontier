@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "conditions": 8,
+  "independent_subset_values": 32768,
+  "monotone_edges": 196608,
+  "policy_values": 416,
+  "max_subset_error": 8.940764795184464e-15,
+  "source_sha256": "975e28f649876a8e6b53cd0c34afdd245e8647b3d55010456a93918807e110bc",
+  "scope": "independent log-domain numerical reconstruction of fixed source model; no statistical generalization or forecast"
+}
