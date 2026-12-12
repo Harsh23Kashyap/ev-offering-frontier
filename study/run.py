@@ -32,7 +32,7 @@ def main():
    for begin in range(0,len(params),500):
     par=params[begin:begin+500];u=x@par.T+asc[:,None];v=new@par.T+asc[ids,None];shift=np.maximum(u.max(axis=0),v.max(axis=0));eb=np.exp(u-shift);en=np.exp(v-shift);d=eb.sum(axis=0);bs=eb[basebev].sum(axis=0)/d;ww=np.vstack([en[groups==g].sum(axis=0)/d for g in range(12)]);allw=en.sum(axis=0)/d
     b.extend(bs.tolist());w.append(ww);baseline.extend(bs.tolist());full.extend(((bs+allw)/(1+allw)).tolist())
-    df=pd.DataFrame(x,columns=cols);df['ASC']=asc;df['type']=np.where(a['is_hev'],'HEV',np.where(basebev,'BEV',np.where(eligible,'CV','PHEV')));df['Model']=['row'+str(i) for i in range(len(x))]
+    df=pd.DataFrame(x,columns=cols);df['ASC']=asc;df['predictedMeanShare']=a['saved_share'];df['type']=np.where(a['is_hev'],'HEV',np.where(basebev,'BEV',np.where(eligible,'CV','PHEV')));df['Model']=['row'+str(i) for i in range(len(x))]
     with contextlib.redirect_stdout(io.StringIO()):src=predictNewVehicles(df,pd.DataFrame(par,columns=cols),newRange=ran,pricePremium=price,ocPropCV=oc_cv,ocPropHEV=oc_hev)
     expected=np.vstack([eb,en])/(d+en.sum(axis=0));means=expected.mean(axis=1);observed=src['predictedMeanShare'].to_numpy();source_error=max(source_error,float(np.max(np.abs(observed-means))));assert source_error<2e-10
     source_sum+=observed*len(par)
