@@ -1,0 +1,20 @@
+{
+  "runtime_files": {
+    "UPSTREAM_LICENSE.txt": "fc0315763797a364efa785581e1d2e1c7f038a131813d4b0803c88030e05cec2",
+    "app.mjs": "419615a531cb938a87cd8a7ccb3e73abca9ef08b64db1f86063c7f1dc1a4abef",
+    "engine.mjs": "90830d15b3b3d096d4d481b82317887ecd2f4df47dd3f26a560c488318580843",
+    "fonts/anton/OFL.txt": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
+    "fonts/anton/SOURCE.txt": "4dcce04f80e0b44b758490a739485e51c3cc05911c588fb2ca4057553dff3447",
+    "fonts/anton/anton-normal-400-latin.woff2": "23aab0b2692a0c89eb7997d3c7cf5bda41276d6cd4ab6cc0edc3edfcece32b09",
+    "fonts/anton/font-face.css": "d896f50de9f21dd16307ea9ec6c6cb620669cdd1c48ad1ab895d20aeb2d4f988",
+    "fonts/hanken-grotesk/OFL.txt": "e02ccb89a86839b22feff7872ff5cc355cc0f58318d29eee20e2cf83a612f16d",
+    "fonts/hanken-grotesk/SOURCE.txt": "42193a231d8c1c989cf123f6e7e427bcfabdb5cff1d8a090408b25acb47c75dd",
+    "fonts/hanken-grotesk/font-face.css": "903bbcfd03e0735b4eacc3291287f30c20b67def0111d39a056016bd921c9091",
+    "fonts/hanken-grotesk/hanken-grotesk-italic-100-900-latin.woff2": "99721f51a4d5925d9d08021fb5575ef017fa18a40578ca897485808ce68bc19a",
+    "fonts/hanken-grotesk/hanken-grotesk-normal-100-900-latin.woff2": "1f21c6eaa0000f3329cfcfac966b43d5bebf5aa610303e33294ac31bc6f4bb59",
+    "index.html": "31f6c78bd4dcf032677ccb17f117123d78ee0309c34665f41b067899770c141d",
+    "index.json": "c456e4c9cf1e2003771029bab12e64fc49597cfe6c5cc0255c61dbe5239a31e3",
+    "study.json.gz": "b23859a669dcde905a0bddd7467fdd56cb89017e47cfb98dfbd4e2e01fb32083",
+    "style.css": "7389a962a5eaeba8f536fc0b8dab5656ba63802f97707bba8750d1d25d285309"
+  }
+}

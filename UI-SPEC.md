@@ -1,0 +1,7 @@
+# Offerline interface contract
+
+An automotive offering desk, not a generic research dashboard. Put the availability question, two conditional findings and a useful selection task first. Warm mineral paper, near-black olive ink, acid-yellow working area and restrained burgundy comparison line. Anton display face paired with Hanken Grotesk body, locally hosted under OFL. Distinct from the preceding marine matrix and pairing-ledger tools.
+
+The figure is the result: exact same-budget envelope over all4096subsets, chosen subset highlighted, full-market reference separately dashed. Twelve nameplates are readable labelled toggles, never tiny unlabeled dots. User-triggered finite rollout animation changes actual selections; pause/stop on interaction, tab hiding and offscreen; reduced-motion gives direct static step. No autoplay or gratuitous backgrounds. Keep source/model scope beside the share, with progressive disclosure for replication limits.
+
+Semantic buttons/fieldset/legend/checkboxes, visible solid focus ring, labelled sliders, keyboard skip,200%text,320pxminimum,table/SVG contained. Live announcements only for user changes. Local notes with explicit Save/Clear/Undo; export uses selected real record and separately labelled manual note. Real data-load failure offers Retry and retains readable research context. Verify responsive/native interactions and actual downloaded export; do not claim VoiceOver/performance certification from a DOM check.
