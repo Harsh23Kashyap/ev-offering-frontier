@@ -3,3 +3,17 @@
 @media(max-width:1000px){.mast{display:none}.opening{gap:4vw}h1{font-size:clamp(65px,9vw,100px)}.conditions{gap:15px;flex-wrap:wrap}.desk{gap:25px}.hero-figure{padding:18px}.figure-label{display:block}.figure-label span{display:block}.workspace-heading{display:block}.workspace-heading p{margin-top:0}}
 @media(max-width:720px){header{padding:15px 5vw;gap:15px;flex-wrap:wrap}header nav{gap:14px;font-size:12px;flex-wrap:wrap;margin-left:0}.wordmark{margin-right:auto;font-size:28px}header nav a:first-child{display:none}header button{padding:6px 10px}main{padding:0 5vw}.opening{grid-template-columns:1fr;padding:35px 0 45px;gap:30px}h1{font-size:clamp(65px,17vw,100px)}.intro{font-size:18px}.hero-figure{margin-right:8px;padding:18px}.figure-label{display:flex;flex-wrap:wrap}.desk,#research{grid-template-columns:1fr}.conditions{gap:20px}.conditions fieldset{flex:1 1 240px}.offering{padding:17px}.budget-head{gap:10px}.budget-head button{font-size:14px}.workspace-heading h2{font-size:40px}.reading{margin-top:10px}#research{gap:20px;padding-top:35px}.research-heading h2{font-size:40px}.launch{font-size:15px}footer a{overflow-wrap:anywhere;max-width:100%}.verdict{min-height:0}button{max-width:100%}.actions .primary{gap:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+.hero-intervals{display:none}
+@media(max-width:600px){
+  .hero-figure>svg{display:none}
+  .hero-intervals{display:block;margin-top:1rem}
+  .hero-intervals p{margin:0 0 .8rem;font-size:.95rem}
+  .hero-intervals ul{list-style:none;margin:0;padding:0}
+  .hero-intervals li+li{margin-top:.85rem}
+  .hero-interval-label{display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;margin-bottom:.25rem}
+  .hero-interval-label span{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .hero-interval-track{position:relative;height:.75rem;background:rgb(36 39 31/.23);border-radius:999px}
+  .hero-interval-track span{position:absolute;left:var(--start);width:var(--span);height:100%;background:var(--black);border-radius:999px}
+  .hero-interval-axis{display:flex;justify-content:space-between;margin-top:.35rem;font-size:.8rem}
+}
